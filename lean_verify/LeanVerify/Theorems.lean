@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms retina_photoreceptor_grid_reentrancy_blocked
+#print axioms retina_photoreceptor_grid_underpaid_rejected
+#print axioms retina_photoreceptor_grid_zero_owner_rejected
+#print axioms retina_photoreceptor_grid_mint_preserves_cap
+#print axioms retina_photoreceptor_grid_mint_conserves_supply_diff
+end LeanVerify
